@@ -2,8 +2,6 @@
 
 PubMed, the US National Library of Medicine's index of more than 40 million medical articles, changes every day. Articles are added, corrected, retracted and sometimes deleted, and the library publishes each day's changes as a large XML file. Anyone who keeps their own copy has to apply those files in the right order, without losing or doubling anything, even if the job crashes halfway. This Java program does that.
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ## What happened over two weeks of real updates
 
 14 files published from 15 to 27 December 2026 were applied in 75 seconds, including the download, with Java limited to 256 MB of memory:
